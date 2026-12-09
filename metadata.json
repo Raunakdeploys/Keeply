@@ -1,0 +1,6 @@
+{
+  "name": "Keeply",
+  "description": "Keeply keeps your receipts, warranties and return dates in one private paper trail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

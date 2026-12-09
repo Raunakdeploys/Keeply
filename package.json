@@ -1,0 +1,40 @@
+{
+  "name": "keeply-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node build.mjs",
+    "start": "NODE_ENV=production node server.js",
+    "lint": "node build.mjs --check"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.6.0",
+    "@firebase/eslint-plugin-security-rules": "^0.0.2",
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@google/genai": "^3.8.0",
+    "@tailwindcss/node": "^4.3.5",
+    "@tailwindcss/oxide": "^4.3.5",
+    "@tanstack/react-query": "^5.101.4",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.2.3",
+    "esbuild": "^0.25.0",
+    "eslint": "^10.16.0",
+    "express": "^4.21.2",
+    "firebase": "^13.4.0",
+    "firebase-admin": "^14.6.0",
+    "lucide-react": "^0.546.0",
+    "nodemailer": "^10.6.5",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "react-router-dom": "^7.18.4",
+    "sonner": "^2.0.7",
+    "tailwind-merge": "^3.6.0",
+    "tailwindcss": "^4.3.3",
+    "three": "^0.187.0"
+  }
+}

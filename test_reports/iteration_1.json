@@ -1,0 +1,65 @@
+{
+  "passed": 8,
+  "failed": 0,
+  "bugs": [],
+  "action_items": [],
+  "retest_needed": false,
+  "checks": [
+    {
+      "criterion": "Dashboard loads with Keeply overview and seeded attention item",
+      "name": "test_dashboard_contains_seeded_attention_item",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "GET /api/v1/dashboard -> 200; counts.purchases >= 1 and expiring_soon includes Samsung 55\" Frame TV warranty."
+    },
+    {
+      "criterion": "User can add a purchase from the dashboard",
+      "name": "test_purchase_create_round_trip",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "POST /api/v1/purchases -> 201; returned fixture id, seller, item, then GET /api/v1/purchases/{id} -> 200."
+    },
+    {
+      "criterion": "Purchases navigation and search work",
+      "name": "test_purchase_search_finds_created_fixture",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "POST /api/v1/purchases -> 201; GET /api/v1/purchases?q=tscheck-search-item -> 200 and returned created id."
+    },
+    {
+      "criterion": "Reminders and settings views work",
+      "name": "test_reminders_and_notifications_endpoints_expose_seeded_data",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "GET /api/v1/notifications -> 200 with Warranty ending soon; GET /api/v1/settings/notifications -> 200 with notification controls."
+    },
+    {
+      "criterion": "Dashboard loads with Keeply overview and seeded attention item",
+      "name": "dashboard-overview-attention",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Dashboard rendered Keeply app, Riya heading, attention panel, purchase count, and scoped Samsung 55\" Frame TV warranty item."
+    },
+    {
+      "criterion": "User can add a purchase from the dashboard",
+      "name": "dashboard-add-purchase",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Opened add-purchase modal, entered seller/item/total, saved, observed success toast, navigated to Purchases, and observed created seller."
+    },
+    {
+      "criterion": "Purchases navigation and search work",
+      "name": "purchases-search-filters",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Sidebar opened Purchases; search field accepted Samsung 55 and filtered to seeded Croma record with 1 record result."
+    },
+    {
+      "criterion": "Reminders and settings views work",
+      "name": "reminders-settings-views",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Public preview URL rendered Reminders with Samsung warranty reminder and Settings with email/in-app toggles and reminder settings card."
+    }
+  ]
+}
